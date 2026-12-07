@@ -1,8 +1,6 @@
 # Installing the Rengoku-hen English patch
 
-Current release **0.9.4** contains **build032**. The public output is RPCS3-only;
-corrected screens still need gameplay testing. First public release 0.1.1
-remains available.
+Current release **0.9.4** contains **build032**. The public output is RPCS3-only.
 
 Download [release 0.9.4](https://github.com/retro-trans/SRW-Z3-R/releases/tag/v0.9.4).
 
@@ -70,8 +68,8 @@ retain older text/code. The title screen should show **v0.9.4** above
 
 This public package has cleared authentication and is for RPCS3. It is not a
 Sony-signed or CFW/HEN installer. CFW packaging tools require private inputs;
-full game packages and debug-PKG deltas are not distributed. Hardware boot and
-gameplay remain untested. See [validation notes](validation/0.9.4.md).
+full game packages and debug-PKG deltas are not distributed. Physical PS3 boot
+remains unverified. See [validation notes](validation/0.9.4.md).
 
 All 77 files matched after isolated native installation. The known headless
 teardown assertion is not a clean shutdown or game boot result.

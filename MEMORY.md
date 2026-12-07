@@ -1,5 +1,9 @@
 # Persistent project memory
 
+- Release-copy preference, 2026-12-07: omit the repeated first-public-release
+  reminder and stale general claims that gameplay or screens still await
+  confirmation. Keep specific compatibility limits and recorded test evidence.
+
 - User request, updated 2026-11-24: credit Retro Trans and show the version at
   the bottom-right of the title screen: `v<version>` above
   `github.com/retro-trans`. Keep the sibling-style small outlined two-line

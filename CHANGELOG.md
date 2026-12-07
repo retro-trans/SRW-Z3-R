@@ -1,5 +1,13 @@
 # Changelog
 
+## 2026-12-07 — Current release wording
+
+- Remove stale general gameplay/screen-confirmation wording and the repeated
+  first-public-release reminder from v0.9.4's release copy, README and current
+  installation guide. Update release-writing guidance to avoid repeating them.
+- Documentation only; build versions, published patch assets and recorded
+  binary validation evidence are unchanged.
+
 ## 2026-11-24 — Published 0.9.4
 
 - Move version above github.com/retro-trans to the requested bottom-right,

@@ -25,15 +25,14 @@ Original Japanese script catalogs and game data remain local.
 **0.9.4** contains **build032**: corrected battle captions and portraits,
 honorific context, settings/BGM layouts, generated skill/reward text,
 carryover panels and a bottom-right version/Retro Trans footer.
-**0.1.1 remains the first public release.**
 
 English sources cover 3,334 story records, 3,575 battle entries and 5,295
-non-dialogue entries, with selected translated artwork. Review flags, further
-artwork/manual work and in-game confirmation remain. Coverage does not mean
+non-dialogue entries, with selected translated artwork. Review flags and further
+artwork/manual work remain. Coverage does not mean
 every screen is translated or fully proofread.
 
 The packed footer, archive readbacks, three native offline decryptions and
-all 77 package/installed files pass. Gameplay and physical PS3 remain untested.
+all 77 package/installed files pass. Physical PS3 boot remains unverified.
 See [release notes](docs/releases/0.9.4.md) and [validation notes](docs/validation/0.9.4.md).
 
 ## Install

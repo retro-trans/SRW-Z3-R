@@ -1,5 +1,10 @@
 # Public repository handoff
 
+Release wording update, 2026-12-07: remove stale general screen/gameplay
+confirmation wording and first-release reminders from current v0.9.4 public
+copy. Preserve specific compatibility limits and recorded validation evidence.
+This is a documentation change, with no build or patch-asset changes.
+
 Public v0.9.4 is published as latest:
 https://github.com/retro-trans/SRW-Z3-R/releases/tag/v0.9.4
 Build032, bottom-right title footer, package and release agree on 0.9.4.
@@ -12,9 +17,9 @@ Nine footer tests and prior 37 regressions pass; packed text, three native
 decryptions, all 77 package files and 77 isolated installed files pass.
 Known installer teardown assertion is not gameplay validation.
 Next complete build is v0.9.5. Full PKGs remain local; public output is
-RPCS3-only. In-game appearance/timing and physical PS3 remain unverified.
+RPCS3-only. Physical PS3 boot remains unverified.
 
 Read BASE_RULES.md, MEMORY.md, docs/LOCAL_SOURCE_DATA.md and docs/RELEASING.md.
 Public locales omit original source text; source-dependent builds require
 matching private inputs. Preserve IDs, fingerprints, glossary references,
-runtime wrappers, existing releases and tags. First public release is 0.1.1.
+runtime wrappers, existing releases and tags.

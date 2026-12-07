@@ -1,8 +1,11 @@
 # Preparing a public release
 
 Current releases use [Retro Trans's standard](https://github.com/retro-trans/retro-trans-tools/blob/main/docs/RELEASE_STANDARD.md)
-manifest **v1** and bare whole-PKG xdeltas. **0.1.1 is the first public release.**
+manifest **v1** and bare whole-PKG xdeltas.
 Never replace published patch bytes or reuse a published version.
+Do not repeat first-release reminders or carry forward stale general claims
+that gameplay/screens await confirmation. Describe the current validation
+scope and specific limitations instead.
 
 1. Verify a complete local NPJB00689 build and `verification/RESULT.json`.
    Read MEMORY.md. New builds must have a matching in-game version/Retro Trans
